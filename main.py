@@ -9,7 +9,7 @@ df = pd.read_csv("monthly_finances.csv")  # Read the CSV file into a pandas Data
 df = df.drop("ID", axis=1)  # Drop the "ID" column from the DataFrame as it is not needed for clustering
 
 x = df[["Monthly_Income", "Monthly_Savings"]]  # Select the features that will be used for clustering
-print(x)  # Print the selected features to the console
+print("Wandile Nene")  # Print the selected features to the console
 
 scaler = StandardScaler() # Create a StandardScaler object
 x_scaled = scaler.fit_transform(x)  # Calculates the mean and standard deviation

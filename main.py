@@ -10,6 +10,7 @@ df = df.drop("ID", axis=1)  # Drop the "ID" column from the DataFrame as it is n
 
 x = df[["Monthly_Income", "Monthly_Savings"]]  # Select the features that will be used for clustering
 print("Printing on the main branch")  # Print the selected features to the console
+print("Wandile Nene")  # Print the selected features to the console
 
 scaler = StandardScaler() # Create a StandardScaler object
 x_scaled = scaler.fit_transform(x)  # Calculates the mean and standard deviation
